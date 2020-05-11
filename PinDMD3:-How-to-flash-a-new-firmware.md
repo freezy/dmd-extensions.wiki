@@ -52,3 +52,7 @@ You'll notice the problem when your animations on your DMD suddenly stop during 
 ## Note 2
 
 There was an issue where the manufacturer of the LED modules [switched the green/blue channels](https://github.com/freezy/dmd-extensions/issues/119#issuecomment-488351946) of the dots without announcing it. So there are PinDMD3s out there with reversed channels, and some with correct channels. That's the reason why you have probably received two firmware versions from @russdx, one with correct channels, and one with reversed channels. Pick the one that works for you.
+
+## How to contact Russ?
+
+The only reason to upgrade your firmware is currently because of [#119](https://github.com/freezy/dmd-extensions/issues/119), so post your KUID there.
